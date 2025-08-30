@@ -1,5 +1,5 @@
 # What is this?
-Configuration is the type of file used to configure how should CargoDrop works. Configuration is provided by the argument `--config` with the file name (relative to base directory) in the command line.
+Configuration is the type of file used to configure how CargoDrop should works. Configuration is provided by the argument `--config` with the file name (relative to base directory) in the command line.
 
 This file must be bundled in along with your resources.
 # File structure
