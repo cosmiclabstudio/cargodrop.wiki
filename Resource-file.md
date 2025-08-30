@@ -43,6 +43,8 @@ Only direct URLs to file is supported. If the URL leads to an redirect or a page
 
 That means most of the time, CDN links will be the most suitable.
 
+If this is not possible, you can upload the file to your preferred provider and grab its direct URL from here.
+
 # Missing download URL
 Upon generating resources with provider enabled such as Modrinth, if the provider unable to find an suitable URL, the direct URL will be left blank. All of these blank URLs will be sorted to the bottom of the list for you to easily fill in the rest.
 
