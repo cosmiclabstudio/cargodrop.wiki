@@ -4,4 +4,4 @@ This is a modpack updater designed for homemade/private Minecraft Server, but ca
 
 By using this software, you agree to the Terms of Conditions and the License that came with the program.
 
-This wiki is intended for developers only.
+This wiki is intended for developers and server administrators only.
