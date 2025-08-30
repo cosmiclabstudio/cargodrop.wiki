@@ -22,9 +22,9 @@ This file must be bundled in along with your resources.
   ]
 }
 ```
-`name`: You guessed it, the name of the resources.
-`welcome_message`: The message that print out at the initial stage.
-`folders`: List of files or folders to be scanned. Support a few regex patterns.
-`ignore`: List of files or folders to be ignored. Support a few regex patterns.
-`update_server`: The remote webserver that will serve the resource file. JSON file name must match the file name provided in `--resources`!
-`preserve`: List of file to be preserved when such file is in the patching removal list. This list will be automatically generated everytime CargoDrop is running.
+- `name`: You guessed it, the name of the resources.
+- `welcome_message`: The message that print out at the initial stage.
+- `folders`: List of files or folders to be scanned. Support a few regex patterns.
+- `ignore`: List of files or folders to be ignored. Support a few regex patterns.
+- `update_server`: The remote webserver that will serve the resource file. JSON file name must match the file name provided in `--resources`!
+- `preserve`: List of file to be preserved when such file is in the patching removal list. This list will be automatically generated everytime CargoDrop is running.
